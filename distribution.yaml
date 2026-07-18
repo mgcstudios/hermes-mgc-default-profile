@@ -1,0 +1,9 @@
+name: default
+version: 1.0.0
+description: Hermes orchestrator (default mode). Coordinates Profile agents, advances work autonomously.
+author: mgcalvo
+license: MIT
+distribution_owned:
+- SOUL.md
+- AGENTS.md
+- distribution.yaml
